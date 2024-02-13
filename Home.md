@@ -10,10 +10,10 @@ Steering Committee:
 * TBD
 
 ## Sub-Groups
-* [IGM & ICM]()
-* [AGN]()
-* [Ionizing Photons]()
-* [Dark Sector]()
+* [IGM & ICM](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/IGM-&-ICM-SG)
+* [AGN](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/AGN-SG)
+* [Ionizing Photons](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/Ionizing-Photons-SG)
+* [Dark Sector](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/Dark-Sector-SG)
 
 ## Meetings
 
