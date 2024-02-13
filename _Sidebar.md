@@ -1,7 +1,6 @@
 # [Galaxy Growth Home](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki)
 
 # Sub-Groups
-* [Galaxy Growth WG](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/Galaxy-Growth-WG)
 * [IGM & ICM SG](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/IGM-&-ICM-SG)
 * [AGN SG](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/AGN-SG)
 * [Ionizing Photons SG](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/Ionizing-Photons-SG)
