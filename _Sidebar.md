@@ -8,7 +8,7 @@
 * [Dark Sector SG](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/Dark-Sector-SG)
 
 # Meetings
-* [WG Meetings: Galaxy Growth]()
+* [WG Meetings: Galaxy Growth](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/SG-Meetings:-IGM-&-ICM)
 * [SG Meetings: IGM & ICM]()
 * [SG Meetings: AGN]()
 * [SG Meetings: Ionizing Photons]()
