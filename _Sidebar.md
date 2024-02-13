@@ -1,10 +1,10 @@
 # [Galaxy Growth Home](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki)
 
 # Sub-Groups
-* [IGM & ICM SG](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/IGM-&-ICM-SG)
-* [AGN SG](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/AGN-SG)
-* [Ionizing Photons SG](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/Ionizing-Photons-SG)
-* [Dark Sector SG](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/Dark-Sector-SG)
+* [IGM & ICM](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/IGM-&-ICM-SG)
+* [AGN](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/AGN-SG)
+* [Ionizing Photons](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/Ionizing-Photons-SG)
+* [Dark Sector](https://github.com/HWO-GOMAP-Working-Groups/Galaxy-Growth/wiki/Dark-Sector-SG)
 
 # Meetings
 * [WG Meetings: Galaxy Growth]()
