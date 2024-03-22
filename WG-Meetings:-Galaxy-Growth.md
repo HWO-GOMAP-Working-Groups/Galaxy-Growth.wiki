@@ -44,7 +44,7 @@ Marc Postman, Swara Ravindranath, Joe Burchett, Sanchayeeta Borthakur, Chris Pac
    * One sub-group modified the survey form and sent it to WG co-chairs for feedback
 
 2. Discussion of organizational structure and meeting cadence
-* Waiting the responses to survey form. Based on initial responses the number of people who can devote enough hours is not too large
-* Forming a core group or steering committee seems like a good approach
-* AGN has many topics (eg; jets, accretion disk, outflows, SMBH) and plans a group for each topic. Was advised to form task groups based on science topics. Idea would be to identify few key science cases and find experts on the different topics needed to address the science case.
+   * Waiting the responses to survey form. Based on initial responses the number of people who can devote enough hours is not too large
+   * Forming a core group or steering committee seems like a good approach
+   * AGN has many topics (eg; jets, accretion disk, outflows, SMBH) and plans a group for each topic. Was advised to form task groups based on science topics. Idea would be to identify few key science cases and find experts on the different topics needed to address the science case.
  
