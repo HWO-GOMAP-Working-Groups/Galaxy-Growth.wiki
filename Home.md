@@ -2,11 +2,11 @@
 
 ## Team
 
-Co-Chairs:
+**Co-Chairs:**
 * Swara Ravindranath, COR (NASA/GSFC)
 * Marc Postman (STScI)
 
-Steering Committee:
+**Steering Committee:**
 (Steering Committee for the WG currently comprises of all the Galaxy Growth Sub-group Co-chairs.)
 * **AGNs:** Chris Packham, Vivian U
 * **IGM/CGM:** Joe Burchett, Sanchayeeta Borthakur
