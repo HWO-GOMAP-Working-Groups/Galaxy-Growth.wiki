@@ -6,7 +6,8 @@
 * Discussion of the work and deliverables
 * Any other topics
 
-**Attendees**: Marc Postman, Swara Ravindranath, Joe Burchett, Sanchayeeta Borthakur, Chris Packham, Vivian U, Jason Rhodes, Richard Massey, Stephan McCandliss
+**Attendees**: 
+Marc Postman, Swara Ravindranath, Joe Burchett, Sanchayeeta Borthakur, Chris Packham, Vivian U, Jason Rhodes, Richard Massey, Stephan McCandliss
 
 1. Introductions from all the sub-group co-chairs
 
@@ -25,3 +26,25 @@
    * incentives for early-career researchers
    * convert the work done for science case development documents into publications
    * Certificate of recognition that can be use to support staff tenure processes.
+
+
+## **12 March 2024**
+
+**Agenda:**
+* Updates on survey forms
+* Discussion of organizational structure and meeting cadence
+* Discussion of the work and deliverables
+* Any other topics
+
+**Attendees**: 
+Marc Postman, Swara Ravindranath, Joe Burchett, Sanchayeeta Borthakur, Chris Packham, Vivian U, Jason Rhodes, Stephan McCandliss, Janice Lee, Paul Scowen, Kevin France
+
+1. Updates on survey forms
+   * Three sub-groups have modified the survey form, reviewed by WG co-chairs, and sent out to community.
+   * One sub-group modified the survey form and sent it to WG co-chairs for feedback
+
+2. Discussion of organizational structure and meeting cadence
+* Waiting the responses to survey form. Based on initial responses the number of people who can devote enough hours is not too large
+* Forming a core group or steering committee seems like a good approach
+* AGN has many topics (eg; jets, accretion disk, outflows, SMBH) and plans a group for each topic. Was advised to form task groups based on science topics. Idea would be to identify few key science cases and find experts on the different topics needed to address the science case.
+ 
