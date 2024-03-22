@@ -1,6 +1,12 @@
-**01 March 2024**
+## **01 March 2024**
 
-Attendees: Marc Postman, Swara Ravindranath, Joe Burchett, Sanchayeeta Borthakur, Chris Packham, Vivian U, Jason Rhodes, Richard Massey, Stephan McCandliss
+**Agenda:**
+* Introductions
+* Discussion of next steps
+* Discussion of the work and deliverables
+* Any other topics
+
+**Attendees**: Marc Postman, Swara Ravindranath, Joe Burchett, Sanchayeeta Borthakur, Chris Packham, Vivian U, Jason Rhodes, Richard Massey, Stephan McCandliss
 
 1. Introductions from all the sub-group co-chairs
 
