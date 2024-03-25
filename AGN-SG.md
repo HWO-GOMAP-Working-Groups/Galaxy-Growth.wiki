@@ -5,8 +5,8 @@ The AGN SG is under the Galaxy Growth WG.
 ## Team
 
 Co-Chairs:
-* TBD
-* TBD
+* Chris Packham (U. Texas, San Antonio)
+* Vivian U (UC Irvine)
 
 GIG POC: Joshua Pepper, NASA HQ
 
