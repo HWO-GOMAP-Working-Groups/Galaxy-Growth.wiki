@@ -5,8 +5,8 @@ The IGM & ICM SG is under the Galaxy Growth WG.
 ## Team
 
 Co-Chairs:
-* TBD
-* TBD
+* Sanchayeeta Borthakur (Arizona State University)
+* Joe Burchett (New Mexico State University)
 
 GIG POC: John O'Meara, Keck Observatory
 
