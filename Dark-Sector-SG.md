@@ -5,8 +5,8 @@ The Dark Sector SG is under the Galaxy Growth WG.
 ## Team
 
 Co-Chairs:
-* TBD
-* TBD
+* Jason Rhodes (JPL/Caltech)
+* Richard Massey (U. Durham)
 
 GIG POC: Megan Ansdell, NASA HQ
 
