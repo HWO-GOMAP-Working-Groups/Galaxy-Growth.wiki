@@ -5,8 +5,8 @@ The Ionizing Photons SG is under the Galaxy Growth WG.
 ## Team
 
 Co-Chairs:
-* TBD
-* TBD
+* Stephan McCandliss (JHU)
+* Allison Strom (Northwestern U)
 
 GIG POC: John O'Meara, Keck Observatory
 
