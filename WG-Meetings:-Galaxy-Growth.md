@@ -58,4 +58,42 @@ Marc Postman, Swara Ravindranath, Joe Burchett, Sanchayeeta Borthakur, Chris Pac
    * Coordination between the GG WG and other WGs.
    * Evolution of Elements WG has overlap with topics in GG WG and would like to have a joint meeting around mid-May.
    * Need to identify liaisons to other simulations WGs (Exposure time calaculators, Science case simulations)
- 
+
+
+## **26 March 2024**
+
+**Agenda:**
+* Updates from the Sub-groups
+* Steps towards the Science Case Development Documents
+* OSDMP compliance 
+* Github access and Wiki for sub-group meeting notes
+* Any other topics
+
+**Attendees**: 
+Marc Postman, Swara Ravindranath, Sanchayeeta Borthakur, Vivian U, Richard Massey, Allison Strom, Stephan McCandliss
+
+1. Updates from the working groups:
+   * Sanch (IGM/CGM): Have a good response to the community survey; beginning to identify science case topics; planning to hold initial community telecon in 2 – 3 weeks.
+   * Richard (Dark Sector): Good community response to survey; held their first community meeting (online) with about 30 people in attendance; broad range of experience from high-school students to senior researchers; next two meetings will focus on developing science use cases. Next meeting is this coming Thursday.
+   * Vivian (AGN): Established steering committee (6 people = 2 faculty + 4 postdocs); have not yet established cadence for SWG meetings but working on that.
+   * Stephan, Allison (Ionizing Photons): first SWG meeting held; started discussions on science cases; still finalizing cadence and schedule of regular meetings.
+
+2. Relevant links for Science Case Development Documents:
+   * SCDD template: https://docs.google.com/document/d/1V_3AGC8s348rjHXltJ00Oe4xtQTDqKveupRHpJg3IrY/edit#heading=h.nbwk239rhg8f
+   * Guidelines from the HWO START + TAG F2F meeting: https://drive.google.com/drive/u/0/folders/1rQBBRxBUgj67IjpQUGGQL2qw7vCTZ-6U  
+   * The goal is to have at least one science completed by the June F2F meeting. 
+
+3. OSDMP compliance:
+   * Link to HWO OSDMP:  https://drive.google.com/drive/u/0/folders/1vidmnb4ssohhlOTtRvU3yum0EwRdbhr1
+   * Read and make sure everyone is okay with it or if there are suggestions to modify for any sub-group please let Marc/Swara know.
+   * Let SG members who are working on codes know that the codes will be subject to the open science policy.
+
+4. Github access and Wiki for sub-group meeting notes:
+   * provided pointer to the Github guide prepared by Megan Ansdell.
+   * SG co-chairs to get access to HWO Github and maintain the meeting notes there.
+   * We reminded SWG co-chairs to post their meeting schedules on START/TAG calendar and to post meeting minutes to HWO GitHub site under their respective SWG directories.
+
+5. Open discussion: Questions and action items
+   * 1.	Who will maintain and update SWG mail lists as the membership expands? Swara to inquire about this.
+   * 2.	If SWG wants to use existing code or proprietary data to develop a science case, does that code or data have to be posted on public github repository? Or would it suffice simply to post the derived high-level results based on those data or code? Concern is that requiring existing code to be public might hinder some activity. Marc will inquire with GIG on this issue.
+   * We informed SWG co-chairs that next F2F meeting is June 3-5. Venue had been Rochester, NY but after the meeting an email from GIG reported that venue switched back to Baltimore area.
