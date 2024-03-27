@@ -81,7 +81,7 @@ Marc Postman, Swara Ravindranath, Sanchayeeta Borthakur, Vivian U, Richard Masse
 2. Relevant links for Science Case Development Documents:
    * SCDD template: https://docs.google.com/document/d/1V_3AGC8s348rjHXltJ00Oe4xtQTDqKveupRHpJg3IrY/edit#heading=h.nbwk239rhg8f
    * Guidelines from the HWO START + TAG F2F meeting: https://drive.google.com/drive/u/0/folders/1rQBBRxBUgj67IjpQUGGQL2qw7vCTZ-6U  
-   * The goal is to have at least one science completed by the June F2F meeting. 
+   * The goal is to have at least one science case completed by the June F2F meeting. 
 
 3. OSDMP compliance:
    * Link to HWO OSDMP:  https://drive.google.com/drive/u/0/folders/1vidmnb4ssohhlOTtRvU3yum0EwRdbhr1
