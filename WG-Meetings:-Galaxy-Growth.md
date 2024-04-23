@@ -10,10 +10,10 @@ Unavailable this week: Richard Massey, Sanch Borthakur
 Spring Symposium at STScI (Swara, Sanch)
 
 AGN SWG Update:
-•	Kick-off meeting held
-•	Full member meeting held later today
-•	Fabio Fauci on steering committee began science case concept
-•	Steering committee formed
+* Kick-off meeting held
+* Full member meeting held later today
+* Fabio Fauci on steering committee began science case concept
+* Steering committee formed
 
 IPhotons SWG Update:
 •	Issues sharing large files.
