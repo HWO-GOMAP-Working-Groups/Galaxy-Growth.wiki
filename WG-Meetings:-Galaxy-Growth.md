@@ -1,3 +1,42 @@
+## **16 April 2024**
+
+**Agenda:**
+* Updates from the Sub-groups
+* Any other topics
+
+**Attendees**: 
+Marc Postman, Swara Ravindranath (briefly), Chris Packham, Jason Rhodes, Joe Burchett, Allison Strom, Stephan McCandliss, Vivian U(joined briefly at very end of meeting)
+Unavailable this week: Richard Massey, Sanch Borthakur
+Spring Symposium at STScI (Swara, Sanch)
+
+AGN SWG Update:
+•	Kick-off meeting held
+•	Full member meeting held later today
+•	Fabio Fauci on steering committee began science case concept
+•	Steering committee formed
+
+IPhotons SWG Update:
+•	Issues sharing large files.
+•	Trying to rally responses to the survey
+•	One science case in work, perhaps more soon
+
+Dark Sector SWG Update:
+•	co-chairs meeting weekly
+•	Steering committee established
+•	full group meetings every 2 weeks
+•	Had one meeting on LUVOIR science cases
+•	Last meeting reviewed at least one science goal case
+•	Next week holding a meeting on HabEx science cases
+
+IGM/CGM SWG Update:
+•	First full SWG meeting next week
+•	Still finalizing membership of steering committee
+•	First science case being developed
+
+Feedback on conferencing platforms:
+•	Some folks prefer zoom – MS Teams doesn’t provide flexibility for other people to start meetings when initiator of meeting is unavailable.
+
+
 ## **26 March 2024**
 
 **Agenda:**
